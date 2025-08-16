@@ -1,0 +1,31 @@
+{
+  "project": "ProjaLink",
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2025-08-16",
+    "author": "Test Suite"
+  },
+  "features": [
+    {
+      "name": "Download",
+      "enabled": true,
+      "config": {
+        "timeout": 30000,
+        "retries": 3
+      }
+    },
+    {
+      "name": "Cache",
+      "enabled": true,
+      "config": {
+        "maxSize": 104857600,
+        "ttl": 86400
+      }
+    }
+  ],
+  "tests": {
+    "unit": 50,
+    "integration": 15,
+    "e2e": 10
+  }
+}
